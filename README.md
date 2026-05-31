@@ -11,6 +11,8 @@ CRM-система для компании по продаже и установ
 - Spring Data JPA / Hibernate
 - PostgreSQL
 - Swagger UI
+- Spring Security
+- JWT (JSON Web Token)
 - Lombok
 
 ## Функциональность
@@ -23,6 +25,12 @@ CRM-система для компании по продаже и установ
 2. Создай базу данных `windows_crm`
 3. Настрой `application.properties`
 4. Запусти проект через IntelliJ IDEA
+
+## Безопасность
+- Регистрация и вход через `/api/auth/register` и `/api/auth/login`
+- JWT токен выдаётся при успешном входе
+- Все endpoints защищены — без токена возвращает 403
+- Роли пользователей: ADMIN, MANAGER
 
 ## API документация
 После запуска доступна по адресу:
